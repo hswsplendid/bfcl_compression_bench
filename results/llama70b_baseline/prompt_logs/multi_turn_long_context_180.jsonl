@@ -1,0 +1,17 @@
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 0, "step": 0, "message_count": 1, "prompt_tokens_est": 6620}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 0, "step": 1, "message_count": 3, "prompt_tokens_est": 6671}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 1, "step": 0, "message_count": 5, "prompt_tokens_est": 6777}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 1, "step": 1, "message_count": 7, "prompt_tokens_est": 7139}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 1, "step": 2, "message_count": 9, "prompt_tokens_est": 7228}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 2, "step": 0, "message_count": 11, "prompt_tokens_est": 7421}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 2, "step": 1, "message_count": 13, "prompt_tokens_est": 8262}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 2, "step": 2, "message_count": 15, "prompt_tokens_est": 8314}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 3, "step": 0, "message_count": 17, "prompt_tokens_est": 8371}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 3, "step": 1, "message_count": 19, "prompt_tokens_est": 8425}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 3, "step": 2, "message_count": 21, "prompt_tokens_est": 9216}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 3, "step": 3, "message_count": 23, "prompt_tokens_est": 9311}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 4, "step": 0, "message_count": 25, "prompt_tokens_est": 9439}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 4, "step": 1, "message_count": 27, "prompt_tokens_est": 9540}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 5, "step": 0, "message_count": 29, "prompt_tokens_est": 9654}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 5, "step": 1, "message_count": 31, "prompt_tokens_est": 9702}
+{"type": "query", "test_id": "multi_turn_long_context_180", "turn": 5, "step": 2, "message_count": 33, "prompt_tokens_est": 9798}

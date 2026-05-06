@@ -1,0 +1,37 @@
+nohup: ignoring input
+[Monitor-Compressed] Initial memory guard...
+[Monitor] Memory: 369Gi free | Cgroup swap: 14MB | cgroup.swappiness=0
+[Monitor-Compressed] run.py started, PID=2601695
+[Monitor-Compressed] Waiting for result file to appear...
+[Monitor-Compressed] Starting from 183 entries, target 200
+
+[Monitor-Compressed] === Checkpoint at 187 entries (06:41:17) ===
+[Monitor-Compressed] Running memory guard...
+[Monitor] Memory: 361Gi free | Cgroup swap: 15MB | cgroup.swappiness=0
+[Monitor] vLLM inference: OK
+Checked entries 183-186: good=4, overflow=0, conn_err=0
+[Monitor-Compressed] ALL CHECKS PASSED | Next checkpoint: 191
+
+[Monitor-Compressed] === Checkpoint at 191 entries (06:45:04) ===
+[Monitor-Compressed] Running memory guard...
+[Monitor] Memory: 355Gi free | Cgroup swap: 15MB | cgroup.swappiness=0
+[Monitor] vLLM inference: OK
+Checked entries 187-190: good=4, overflow=0, conn_err=0
+[Monitor-Compressed] ALL CHECKS PASSED | Next checkpoint: 195
+
+[Monitor-Compressed] === Checkpoint at 195 entries (06:48:35) ===
+[Monitor-Compressed] Running memory guard...
+[Monitor] Memory: 349Gi free | Cgroup swap: 15MB | cgroup.swappiness=0
+[Monitor] vLLM inference: OK
+Checked entries 191-194: good=4, overflow=0, conn_err=0
+[Monitor-Compressed] ALL CHECKS PASSED | Next checkpoint: 199
+
+[Monitor-Compressed] === Checkpoint at 199 entries (06:51:06) ===
+[Monitor-Compressed] Running memory guard...
+[Monitor] Memory: 346Gi free | Cgroup swap: 15MB | cgroup.swappiness=0
+[Monitor] vLLM inference: OK
+Checked entries 195-198: good=4, overflow=0, conn_err=0
+[Monitor-Compressed] ALL CHECKS PASSED | Next checkpoint: 203
+[Monitor-Compressed] run.py exited. Entries: 200
+[Monitor-Compressed] ALL DONE! 200/200
+Checked entries 183-199: good=17, overflow=0, conn_err=0

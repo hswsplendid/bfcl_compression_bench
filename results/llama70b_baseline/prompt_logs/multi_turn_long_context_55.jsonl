@@ -1,0 +1,16 @@
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 0, "step": 0, "message_count": 1, "prompt_tokens_est": 6902}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 0, "step": 1, "message_count": 3, "prompt_tokens_est": 6942}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 0, "step": 2, "message_count": 5, "prompt_tokens_est": 7012}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 0, "step": 3, "message_count": 7, "prompt_tokens_est": 7082}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 0, "step": 4, "message_count": 9, "prompt_tokens_est": 7135}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 0, "step": 5, "message_count": 11, "prompt_tokens_est": 7186}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 0, "step": 6, "message_count": 13, "prompt_tokens_est": 7239}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 0, "step": 7, "message_count": 15, "prompt_tokens_est": 7284}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 1, "step": 0, "message_count": 17, "prompt_tokens_est": 7413}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 1, "step": 1, "message_count": 19, "prompt_tokens_est": 9113}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 2, "step": 0, "message_count": 21, "prompt_tokens_est": 9238}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 2, "step": 1, "message_count": 23, "prompt_tokens_est": 9332}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 3, "step": 0, "message_count": 25, "prompt_tokens_est": 9454}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 3, "step": 1, "message_count": 27, "prompt_tokens_est": 9527}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 4, "step": 0, "message_count": 29, "prompt_tokens_est": 9633}
+{"type": "query", "test_id": "multi_turn_long_context_55", "turn": 4, "step": 1, "message_count": 31, "prompt_tokens_est": 9690}

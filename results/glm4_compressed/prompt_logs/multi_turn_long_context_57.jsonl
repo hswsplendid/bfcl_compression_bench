@@ -1,0 +1,4 @@
+{"type": "query", "test_id": "multi_turn_long_context_57", "turn": 0, "step": 0, "message_count": 1, "prompt_tokens_est": 7944}
+{"type": "query", "test_id": "multi_turn_long_context_57", "turn": 0, "step": 1, "message_count": 3, "prompt_tokens_est": 11168}
+{"type": "compression", "test_id": "multi_turn_long_context_57", "turn": 1, "compression_info": {"mode": "token_budget", "original_message_count": 4, "compressed_message_count": 5, "messages_summarized": 0, "turn_prefix_messages": 1, "messages_kept": 3, "turns_summarized": null, "turns_kept": null, "original_tokens_est": 3298, "compressed_tokens_est": 3410, "summary_char_length": 415, "summary_generation_time_s": 1.678, "is_split_turn": true, "had_previous_summary": false, "quality_guard_used": false, "keep_recent_tokens": 2000, "cut_index": 1, "C1_tokens": 3251, "C2_tokens": 47}}
+{"type": "query", "test_id": "multi_turn_long_context_57", "turn": 1, "step": 0, "message_count": 6, "prompt_tokens_est": 11364}

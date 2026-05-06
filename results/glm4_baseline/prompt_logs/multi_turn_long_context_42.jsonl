@@ -1,0 +1,7 @@
+{"type": "query", "test_id": "multi_turn_long_context_42", "turn": 0, "step": 0, "message_count": 1, "prompt_tokens_est": 6835}
+{"type": "query", "test_id": "multi_turn_long_context_42", "turn": 0, "step": 1, "message_count": 3, "prompt_tokens_est": 6870}
+{"type": "query", "test_id": "multi_turn_long_context_42", "turn": 0, "step": 2, "message_count": 5, "prompt_tokens_est": 6907}
+{"type": "query", "test_id": "multi_turn_long_context_42", "turn": 1, "step": 0, "message_count": 7, "prompt_tokens_est": 6959}
+{"type": "query", "test_id": "multi_turn_long_context_42", "turn": 1, "step": 1, "message_count": 9, "prompt_tokens_est": 7015}
+{"type": "query", "test_id": "multi_turn_long_context_42", "turn": 2, "step": 0, "message_count": 11, "prompt_tokens_est": 7061}
+{"type": "query", "test_id": "multi_turn_long_context_42", "turn": 2, "step": 1, "message_count": 13, "prompt_tokens_est": 7116}

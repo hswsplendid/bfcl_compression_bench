@@ -1,0 +1,13 @@
+{"type": "query", "test_id": "multi_turn_long_context_93", "turn": 0, "step": 0, "message_count": 1, "prompt_tokens_est": 4995}
+{"type": "query", "test_id": "multi_turn_long_context_93", "turn": 0, "step": 1, "message_count": 3, "prompt_tokens_est": 6665}
+{"type": "query", "test_id": "multi_turn_long_context_93", "turn": 1, "step": 0, "message_count": 5, "prompt_tokens_est": 6721}
+{"type": "query", "test_id": "multi_turn_long_context_93", "turn": 1, "step": 1, "message_count": 7, "prompt_tokens_est": 6761}
+{"type": "query", "test_id": "multi_turn_long_context_93", "turn": 1, "step": 2, "message_count": 9, "prompt_tokens_est": 6831}
+{"type": "query", "test_id": "multi_turn_long_context_93", "turn": 1, "step": 3, "message_count": 11, "prompt_tokens_est": 6901}
+{"type": "query", "test_id": "multi_turn_long_context_93", "turn": 1, "step": 4, "message_count": 13, "prompt_tokens_est": 6954}
+{"type": "query", "test_id": "multi_turn_long_context_93", "turn": 1, "step": 5, "message_count": 15, "prompt_tokens_est": 7005}
+{"type": "query", "test_id": "multi_turn_long_context_93", "turn": 1, "step": 6, "message_count": 17, "prompt_tokens_est": 7058}
+{"type": "query", "test_id": "multi_turn_long_context_93", "turn": 1, "step": 7, "message_count": 19, "prompt_tokens_est": 8758}
+{"type": "compression", "test_id": "multi_turn_long_context_93", "turn": 2, "compression_info": {"mode": "token_budget", "original_message_count": 20, "compressed_message_count": 5, "messages_summarized": 4, "turn_prefix_messages": 13, "messages_kept": 3, "turns_summarized": null, "turns_kept": null, "original_tokens_est": 5391, "compressed_tokens_est": 4063, "summary_char_length": 2776, "summary_generation_time_s": 45.038, "is_split_turn": true, "had_previous_summary": false, "quality_guard_used": false, "keep_recent_tokens": 2000, "cut_index": 17, "C1_tokens": 3314, "C2_tokens": 2077}}
+{"type": "query", "test_id": "multi_turn_long_context_93", "turn": 2, "step": 0, "message_count": 6, "prompt_tokens_est": 9085}
+{"type": "query", "test_id": "multi_turn_long_context_93", "turn": 2, "step": 1, "message_count": 8, "prompt_tokens_est": 9131}

@@ -1,0 +1,23 @@
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 0, "step": 0, "message_count": 1, "prompt_tokens_est": 7739}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 0, "step": 1, "message_count": 3, "prompt_tokens_est": 7831}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 0, "step": 2, "message_count": 5, "prompt_tokens_est": 7924}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 0, "step": 3, "message_count": 7, "prompt_tokens_est": 7999}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 0, "step": 4, "message_count": 9, "prompt_tokens_est": 8044}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 0, "step": 5, "message_count": 11, "prompt_tokens_est": 8406}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 0, "step": 6, "message_count": 13, "prompt_tokens_est": 8463}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 0, "step": 7, "message_count": 15, "prompt_tokens_est": 9456}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 1, "step": 0, "message_count": 17, "prompt_tokens_est": 9604}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 1, "step": 1, "message_count": 19, "prompt_tokens_est": 9687}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 1, "step": 2, "message_count": 21, "prompt_tokens_est": 10627}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 1, "step": 3, "message_count": 23, "prompt_tokens_est": 10709}
+{"type": "compression", "test_id": "multi_turn_long_context_174", "turn": 2, "compression_info": {"mode": "token_budget", "original_message_count": 24, "compressed_message_count": 13, "messages_summarized": 0, "turn_prefix_messages": 13, "messages_kept": 11, "turns_summarized": null, "turns_kept": null, "original_tokens_est": 3100, "compressed_tokens_est": 2701, "summary_char_length": 1421, "summary_generation_time_s": 16.714, "is_split_turn": true, "had_previous_summary": false, "quality_guard_used": false, "keep_recent_tokens": 2000, "cut_index": 13, "C1_tokens": 2291, "C2_tokens": 809}}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 2, "step": 0, "message_count": 14, "prompt_tokens_est": 10402}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 2, "step": 1, "message_count": 16, "prompt_tokens_est": 10455}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 2, "step": 2, "message_count": 18, "prompt_tokens_est": 11395}
+{"type": "compression", "test_id": "multi_turn_long_context_174", "turn": 3, "compression_info": {"mode": "token_budget", "original_message_count": 19, "compressed_message_count": 13, "messages_summarized": 5, "turn_prefix_messages": 3, "messages_kept": 11, "turns_summarized": null, "turns_kept": null, "original_tokens_est": 3779, "compressed_tokens_est": 2530, "summary_char_length": 1326, "summary_generation_time_s": 21.578, "is_split_turn": true, "had_previous_summary": true, "quality_guard_used": false, "keep_recent_tokens": 2000, "cut_index": 8, "C1_tokens": 2143, "C2_tokens": 1636}}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 3, "step": 0, "message_count": 14, "prompt_tokens_est": 10247}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 3, "step": 1, "message_count": 16, "prompt_tokens_est": 10304}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 3, "step": 2, "message_count": 18, "prompt_tokens_est": 10431}
+{"type": "compression", "test_id": "multi_turn_long_context_174", "turn": 4, "compression_info": {"mode": "token_budget", "original_message_count": 19, "compressed_message_count": 19, "messages_summarized": 0, "turn_prefix_messages": 2, "messages_kept": 17, "turns_summarized": null, "turns_kept": null, "original_tokens_est": 2793, "compressed_tokens_est": 2940, "summary_char_length": 1917, "summary_generation_time_s": 6.675, "is_split_turn": true, "had_previous_summary": true, "quality_guard_used": false, "keep_recent_tokens": 2000, "cut_index": 2, "C1_tokens": 2406, "C2_tokens": 387}}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 4, "step": 0, "message_count": 20, "prompt_tokens_est": 10619}
+{"type": "query", "test_id": "multi_turn_long_context_174", "turn": 4, "step": 1, "message_count": 22, "prompt_tokens_est": 10680}

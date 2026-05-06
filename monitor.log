@@ -1,0 +1,50 @@
+nohup: ignoring input
+[Monitor] Starting from 173 entries, target 200
+[Monitor] Initial memory guard...
+[Monitor] Memory: 354Gi free | Cgroup swap: 15MB | cgroup.swappiness=0
+[Monitor] run.py started, PID=1924518
+
+[Monitor] === Checkpoint at 177 entries (18:37:16) ===
+[Monitor] Running memory guard...
+[Monitor] Memory: 350Gi free | Cgroup swap: 15MB | cgroup.swappiness=0
+[Monitor] vLLM inference: OK
+Checked entries 173-176: good=4, overflow=0, conn_err=0
+[Monitor] ALL CHECKS PASSED | Next checkpoint: 181
+
+[Monitor] === Checkpoint at 181 entries (18:39:49) ===
+[Monitor] Running memory guard...
+[Monitor] Memory: 347Gi free | Cgroup swap: 16MB | cgroup.swappiness=0
+[Monitor] vLLM inference: OK
+Checked entries 177-180: good=4, overflow=0, conn_err=0
+[Monitor] ALL CHECKS PASSED | Next checkpoint: 185
+
+[Monitor] === Checkpoint at 185 entries (18:43:06) ===
+[Monitor] Running memory guard...
+[Monitor] Memory: 340Gi free | Cgroup swap: 14MB | cgroup.swappiness=0
+[Monitor] vLLM inference: OK
+Checked entries 181-184: good=4, overflow=0, conn_err=0
+[Monitor] ALL CHECKS PASSED | Next checkpoint: 189
+
+[Monitor] === Checkpoint at 189 entries (18:46:53) ===
+[Monitor] Running memory guard...
+[Monitor] Memory: 335Gi free | Cgroup swap: 14MB | cgroup.swappiness=0
+[Monitor] vLLM inference: OK
+Checked entries 185-188: good=4, overflow=0, conn_err=0
+[Monitor] ALL CHECKS PASSED | Next checkpoint: 193
+
+[Monitor] === Checkpoint at 193 entries (18:50:10) ===
+[Monitor] Running memory guard...
+[Monitor] Memory: 329Gi free | Cgroup swap: 17MB | cgroup.swappiness=0
+[Monitor] vLLM inference: OK
+Checked entries 189-192: good=4, overflow=0, conn_err=0
+[Monitor] ALL CHECKS PASSED | Next checkpoint: 197
+
+[Monitor] === Checkpoint at 197 entries (18:53:42) ===
+[Monitor] Running memory guard...
+[Monitor] Memory: 325Gi free | Cgroup swap: 15MB | cgroup.swappiness=0
+[Monitor] vLLM inference: OK
+Checked entries 193-196: good=4, overflow=0, conn_err=0
+[Monitor] ALL CHECKS PASSED | Next checkpoint: 201
+[Monitor] run.py exited. Entries: 200
+[Monitor] ALL DONE! 200/200
+Checked entries 173-199: good=27, overflow=0, conn_err=0

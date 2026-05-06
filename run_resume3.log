@@ -1,0 +1,256 @@
+[model_patch] Registered: Qwen3-30B-A3B-baseline, Qwen3-30B-A3B-compressed-k1-t2 (model=/root/share/models/Qwen3-30B-A3B)
+[model_patch] Registered: Qwen3-30B-A3B-baseline, Qwen3-30B-A3B-compressed-k1-t2 (model=/root/share/models/Qwen3-30B-A3B)
+
+======================================================================
+  Generating: mode=baseline  model=Qwen3-30B-A3B-baseline
+  Categories: ['multi_turn_long_context']
+  Result dir: /root/bfcl_compression_bench/results/baseline/bfcl_results
+======================================================================
+
+Generating results for ['Qwen3-30B-A3B-baseline']
+Running full test cases for categories: ['multi_turn_long_context'].
+Loaded tokenizer from REMOTE_OPENAI_TOKENIZER_PATH: /root/share/models/Qwen3-30B-A3B
+Max context length: 40960
+server is ready!
+Generating results for Qwen3-30B-A3B-baseline:   0%|          | 0/90 [00:00<?, ?it/s]----------------------------------------------------------------------------------------------------
+ID: long_context_110, Turn: 0, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_110, Turn: 0, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_110, Turn: 1, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_110, Turn: 1, Step: 1
+                                                                                     ----------------------------------------------------------------------------------------------------
+❗️❗️ Error occurred during inference. Continuing to next test case.
+❗️❗️ Test case ID: multi_turn_long_context_110, Error: Error code: 400 - {'object': 'error', 'message': "This model's maximum context length is 32768 tokens. However, you requested 45059 tokens (44059 in the messages, 1000 in the completion). Please reduce the length of the messages or completion.", 'type': 'BadRequestError', 'param': None, 'code': 400}
+Traceback (most recent call last):
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/_llm_response_generation.py", line 194, in multi_threaded_inference
+    result, metadata = handler.inference(
+  File "/root/bfcl_compression_bench/handler.py", line 127, in inference
+    result, metadata = super().inference(
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/local_inference/base_oss_handler.py", line 60, in inference
+    return self.inference_multi_turn_prompting(
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/base_handler.py", line 512, in inference_multi_turn_prompting
+    api_response, query_latency = self._query_prompting(inference_data)
+  File "/root/bfcl_compression_bench/handler.py", line 221, in _query_prompting
+    return super()._query_prompting(inference_data)
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/local_inference/base_oss_handler.py", line 355, in _query_prompting
+    api_response = self.client.completions.create(
+  File "/usr/local/lib/python3.10/dist-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/openai/resources/completions.py", line 554, in create
+    return self._post(
+  File "/usr/local/lib/python3.10/dist-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/usr/local/lib/python3.10/dist-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'object': 'error', 'message': "This model's maximum context length is 32768 tokens. However, you requested 45059 tokens (44059 in the messages, 1000 in the completion). Please reduce the length of the messages or completion.", 'type': 'BadRequestError', 'param': None, 'code': 400}
+----------------------------------------------------------------------------------------------------
+Generating results for Qwen3-30B-A3B-baseline:   0%|          | 0/90 [03:27<?, ?it/s]Generating results for Qwen3-30B-A3B-baseline:   1%|          | 1/90 [03:27<5:08:28, 207.96s/it]----------------------------------------------------------------------------------------------------
+ID: long_context_111, Turn: 0, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_111, Turn: 0, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_111, Turn: 1, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_111, Turn: 1, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_111, Turn: 2, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_111, Turn: 2, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_111, Turn: 3, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_111, Turn: 3, Step: 1
+Empty response from the model. Proceed to next turn.
+Generating results for Qwen3-30B-A3B-baseline:   2%|▏         | 2/90 [03:57<2:47:22, 114.12s/it]----------------------------------------------------------------------------------------------------
+ID: long_context_112, Turn: 0, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_112, Turn: 0, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_112, Turn: 1, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_112, Turn: 1, Step: 1
+                                                                                                ----------------------------------------------------------------------------------------------------
+❗️❗️ Error occurred during inference. Continuing to next test case.
+❗️❗️ Test case ID: multi_turn_long_context_112, Error: Error code: 400 - {'object': 'error', 'message': "This model's maximum context length is 32768 tokens. However, you requested 46719 tokens (45719 in the messages, 1000 in the completion). Please reduce the length of the messages or completion.", 'type': 'BadRequestError', 'param': None, 'code': 400}
+Traceback (most recent call last):
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/_llm_response_generation.py", line 194, in multi_threaded_inference
+    result, metadata = handler.inference(
+  File "/root/bfcl_compression_bench/handler.py", line 127, in inference
+    result, metadata = super().inference(
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/local_inference/base_oss_handler.py", line 60, in inference
+    return self.inference_multi_turn_prompting(
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/base_handler.py", line 512, in inference_multi_turn_prompting
+    api_response, query_latency = self._query_prompting(inference_data)
+  File "/root/bfcl_compression_bench/handler.py", line 221, in _query_prompting
+    return super()._query_prompting(inference_data)
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/local_inference/base_oss_handler.py", line 355, in _query_prompting
+    api_response = self.client.completions.create(
+  File "/usr/local/lib/python3.10/dist-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/openai/resources/completions.py", line 554, in create
+    return self._post(
+  File "/usr/local/lib/python3.10/dist-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/usr/local/lib/python3.10/dist-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'object': 'error', 'message': "This model's maximum context length is 32768 tokens. However, you requested 46719 tokens (45719 in the messages, 1000 in the completion). Please reduce the length of the messages or completion.", 'type': 'BadRequestError', 'param': None, 'code': 400}
+----------------------------------------------------------------------------------------------------
+Generating results for Qwen3-30B-A3B-baseline:   2%|▏         | 2/90 [08:25<2:47:22, 114.12s/it]Generating results for Qwen3-30B-A3B-baseline:   3%|▎         | 3/90 [08:25<4:07:41, 170.82s/it]----------------------------------------------------------------------------------------------------
+ID: long_context_113, Turn: 0, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_113, Turn: 0, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_113, Turn: 1, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_113, Turn: 1, Step: 1
+                                                                                                ----------------------------------------------------------------------------------------------------
+❗️❗️ Error occurred during inference. Continuing to next test case.
+❗️❗️ Test case ID: multi_turn_long_context_113, Error: Error code: 400 - {'object': 'error', 'message': "This model's maximum context length is 32768 tokens. However, you requested 40958 tokens (36863 in the messages, 4095 in the completion). Please reduce the length of the messages or completion.", 'type': 'BadRequestError', 'param': None, 'code': 400}
+Traceback (most recent call last):
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/_llm_response_generation.py", line 194, in multi_threaded_inference
+    result, metadata = handler.inference(
+  File "/root/bfcl_compression_bench/handler.py", line 127, in inference
+    result, metadata = super().inference(
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/local_inference/base_oss_handler.py", line 60, in inference
+    return self.inference_multi_turn_prompting(
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/base_handler.py", line 512, in inference_multi_turn_prompting
+    api_response, query_latency = self._query_prompting(inference_data)
+  File "/root/bfcl_compression_bench/handler.py", line 221, in _query_prompting
+    return super()._query_prompting(inference_data)
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/local_inference/base_oss_handler.py", line 355, in _query_prompting
+    api_response = self.client.completions.create(
+  File "/usr/local/lib/python3.10/dist-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/openai/resources/completions.py", line 554, in create
+    return self._post(
+  File "/usr/local/lib/python3.10/dist-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/usr/local/lib/python3.10/dist-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'object': 'error', 'message': "This model's maximum context length is 32768 tokens. However, you requested 40958 tokens (36863 in the messages, 4095 in the completion). Please reduce the length of the messages or completion.", 'type': 'BadRequestError', 'param': None, 'code': 400}
+----------------------------------------------------------------------------------------------------
+Generating results for Qwen3-30B-A3B-baseline:   3%|▎         | 3/90 [08:33<4:07:41, 170.82s/it]Generating results for Qwen3-30B-A3B-baseline:   4%|▍         | 4/90 [08:33<2:57:03, 123.53s/it]----------------------------------------------------------------------------------------------------
+ID: long_context_114, Turn: 0, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_114, Turn: 0, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_114, Turn: 1, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_114, Turn: 1, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_114, Turn: 2, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_114, Turn: 2, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_114, Turn: 3, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_114, Turn: 3, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_114, Turn: 4, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_114, Turn: 4, Step: 1
+Empty response from the model. Proceed to next turn.
+Generating results for Qwen3-30B-A3B-baseline:   6%|▌         | 5/90 [13:25<3:53:12, 164.61s/it]----------------------------------------------------------------------------------------------------
+ID: long_context_115, Turn: 0, Step: 0
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_115, Turn: 1, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_115, Turn: 1, Step: 1
+                                                                                                ----------------------------------------------------------------------------------------------------
+❗️❗️ Error occurred during inference. Continuing to next test case.
+❗️❗️ Test case ID: multi_turn_long_context_115, Error: Error code: 400 - {'object': 'error', 'message': "This model's maximum context length is 32768 tokens. However, you requested 39298 tokens (35202 in the messages, 4096 in the completion). Please reduce the length of the messages or completion.", 'type': 'BadRequestError', 'param': None, 'code': 400}
+Traceback (most recent call last):
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/_llm_response_generation.py", line 194, in multi_threaded_inference
+    result, metadata = handler.inference(
+  File "/root/bfcl_compression_bench/handler.py", line 127, in inference
+    result, metadata = super().inference(
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/local_inference/base_oss_handler.py", line 60, in inference
+    return self.inference_multi_turn_prompting(
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/base_handler.py", line 512, in inference_multi_turn_prompting
+    api_response, query_latency = self._query_prompting(inference_data)
+  File "/root/bfcl_compression_bench/handler.py", line 221, in _query_prompting
+    return super()._query_prompting(inference_data)
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/local_inference/base_oss_handler.py", line 355, in _query_prompting
+    api_response = self.client.completions.create(
+  File "/usr/local/lib/python3.10/dist-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/openai/resources/completions.py", line 554, in create
+    return self._post(
+  File "/usr/local/lib/python3.10/dist-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/usr/local/lib/python3.10/dist-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'object': 'error', 'message': "This model's maximum context length is 32768 tokens. However, you requested 39298 tokens (35202 in the messages, 4096 in the completion). Please reduce the length of the messages or completion.", 'type': 'BadRequestError', 'param': None, 'code': 400}
+----------------------------------------------------------------------------------------------------
+Generating results for Qwen3-30B-A3B-baseline:   6%|▌         | 5/90 [13:29<3:53:12, 164.61s/it]Generating results for Qwen3-30B-A3B-baseline:   7%|▋         | 6/90 [13:29<3:02:23, 130.27s/it]----------------------------------------------------------------------------------------------------
+ID: long_context_116, Turn: 0, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_116, Turn: 0, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_116, Turn: 1, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_116, Turn: 1, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_116, Turn: 2, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_116, Turn: 2, Step: 1
+                                                                                                ----------------------------------------------------------------------------------------------------
+❗️❗️ Error occurred during inference. Continuing to next test case.
+❗️❗️ Test case ID: multi_turn_long_context_116, Error: Error code: 400 - {'object': 'error', 'message': "This model's maximum context length is 32768 tokens. However, you requested 43306 tokens (42306 in the messages, 1000 in the completion). Please reduce the length of the messages or completion.", 'type': 'BadRequestError', 'param': None, 'code': 400}
+Traceback (most recent call last):
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/_llm_response_generation.py", line 194, in multi_threaded_inference
+    result, metadata = handler.inference(
+  File "/root/bfcl_compression_bench/handler.py", line 127, in inference
+    result, metadata = super().inference(
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/local_inference/base_oss_handler.py", line 60, in inference
+    return self.inference_multi_turn_prompting(
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/base_handler.py", line 512, in inference_multi_turn_prompting
+    api_response, query_latency = self._query_prompting(inference_data)
+  File "/root/bfcl_compression_bench/handler.py", line 221, in _query_prompting
+    return super()._query_prompting(inference_data)
+  File "/root/gorilla/berkeley-function-call-leaderboard/bfcl_eval/model_handler/local_inference/base_oss_handler.py", line 355, in _query_prompting
+    api_response = self.client.completions.create(
+  File "/usr/local/lib/python3.10/dist-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/openai/resources/completions.py", line 554, in create
+    return self._post(
+  File "/usr/local/lib/python3.10/dist-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/usr/local/lib/python3.10/dist-packages/openai/_base_client.py", line 1070, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'object': 'error', 'message': "This model's maximum context length is 32768 tokens. However, you requested 43306 tokens (42306 in the messages, 1000 in the completion). Please reduce the length of the messages or completion.", 'type': 'BadRequestError', 'param': None, 'code': 400}
+----------------------------------------------------------------------------------------------------
+Generating results for Qwen3-30B-A3B-baseline:   7%|▋         | 6/90 [16:54<3:02:23, 130.27s/it]Generating results for Qwen3-30B-A3B-baseline:   8%|▊         | 7/90 [16:54<3:20:08, 144.69s/it]----------------------------------------------------------------------------------------------------
+ID: long_context_117, Turn: 0, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_117, Turn: 0, Step: 1
+----------------------------------------------------------------------------------------------------
+ID: long_context_117, Turn: 0, Step: 2
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_117, Turn: 1, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_117, Turn: 1, Step: 1
+Empty response from the model. Proceed to next turn.
+----------------------------------------------------------------------------------------------------
+ID: long_context_117, Turn: 2, Step: 0
+----------------------------------------------------------------------------------------------------
+ID: long_context_117, Turn: 2, Step: 1
+Generating results for Qwen3-30B-A3B-baseline:   8%|▊         | 7/90 [22:28<4:26:29, 192.64s/it]
+/usr/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
